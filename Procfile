@@ -1,0 +1,1 @@
+worker: python trackerv3.py
